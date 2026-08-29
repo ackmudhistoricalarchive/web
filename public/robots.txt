@@ -1,0 +1,14 @@
+# Served by app-server.js from public/, which is checked before the SPA
+# fallback. Without a real file here /robots.txt matched no route, fell through
+# to index.html and answered 200 text/html — which a crawler reads as a
+# robots.txt containing no valid rules, and several checkers report as the site
+# having none at all.
+
+User-agent: *
+Allow: /
+
+# Not pages. /api/* is the who/gsgp/reference JSON the app calls for itself and
+# /health is the liveness probe; crawling either wastes budget on content that
+# is never a search result.
+Disallow: /api/
+Disallow: /health
