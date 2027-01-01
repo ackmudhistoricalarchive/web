@@ -39,6 +39,8 @@ const DEFAULT_MUD_WS_TARGETS = {
   ack41: { host: '10.1.0.244', port: 4000, name: 'ACK! 4.1' },
   assault: { host: '10.1.0.245', port: 4000, name: 'Assault 3.0' },
   ackfuss: { host: '10.1.0.250', port: 4000, name: 'ACK!FUSS' },
+  adesa: { host: '127.0.0.1', port: 8896, name: 'Adesa' },
+  dawnofwar: { host: '127.0.0.1', port: 8897, name: 'Dawn of War' },
 };
 
 function envTarget(key, fallback) {
